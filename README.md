@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Nagesh%20Nel&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Nagesh%20A&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
 # Full Stack Engineer | Java | Spring Boot | ReactJS | AI-Assisted Engineering
 
